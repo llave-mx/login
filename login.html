@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.yoremia.gob.mx/login by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 15 Nov 2025 20:33:47 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="robots" content="noindex">
+	<title>Yoremia - Inicie sesión</title>
+
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+	  <!-- GOOGLE FONT -->
+	<link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700' rel='stylesheet' type='text/css'>
+	<link href="https://fonts.googleapis.com/css?family=Yanone+Kaffeesatz" rel="stylesheet">
+
+  	<link rel="stylesheet" href="assets/css/stylefefb.css?b=7.8">
+  	<link rel="stylesheet" href="assets/css/defaultfefb.css?b=7.8" id="option_color">
+
+	<!-- Icons -->
+	<link rel="shortcut icon" href="assets/img/favicon.png">
+	<link rel="stylesheet" type="text/css" href="assets/css/estilos_yoremiafefb.css?b=7.8">
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script>
+		if (window.localStorage) {
+
+			localStorage.removeItem('mensajesmain');
+			localStorage.removeItem("history_consultaAlumnos");
+		}
+	</script>
+	<script src='https://www.google.com/recaptcha/api.js'></script>
+</head>
+<body class="body-login">
+	
+	<div class="login-card">
+		<div class="login-heading bg-color-1 border-color-1">
+    	<h3 class="text-center login-title">Iniciar Sesión</h3>
+	  </div>
+    <div class="login-body">
+      <div class="box-img text-center">
+        <img src="assets/img/logo-main.png" alt="Yoremia" class="img-responsive-login">
+      </div>
+      
+      <div class="mensajes_login">
+                <div class="form-group">
+          <label style="text-align: justify;  color:#ea7066; font-size:14px">
+            <i class="fa fa-info-circle"></i> Estimado maestro si usted es de nivel secundaria el usuario para acceder deberá iniciar con la palabra ADMINSEC@XXXXXXXXXX.X
+          </label>
+        </div>
+        <hr />
+        <form action="http://www.yoremia.gob.mx/login" id="formulario-login" class="form-signin" method="post" accept-charset="utf-8">
+          <div class="form-group formField input-group">
+            <input value="" class="form-control solomayusculas" type="text" required id="nombre_usuario" name="nombre_usuario" placeholder="Nombre de usuario" />
+          </div>
+          <div class="form-group formField">
+            <div class="input-container-pass">
+              <input value="" class="form-control" type="password" required id="contrasena_usuario" name="contrasena_usuario" placeholder="Contraseña" />
+              <i id="togglePassword" class="fa-solid fa-eye-slash toggle-password"></i>  
+            </div>
+          </div>
+          <div class="form-group mb-3">
+            <div class="checkbox-inline">
+                <label><input class="check-color-3" type="checkbox" checked="checked" id="terminos" name="terminos" value="1"> He leído y acepto las <a href="#" data-bs-toggle="modal" data-bs-target="#modalterminos">responsabilidades</a> establecidas.</label>
+            </div>
+          </div>
+          <div class="form-group formField col-lg-12">
+            <button class="g-recaptcha bg-color-3 border-color-3 btn btn-primary w-100" data-sitekey="6LeEhy4mAAAAAKozFJ2e9MQxoNZhexJDEpUIeZmZ" id="btn-login" data-callback="onSubmit" data-action="submit">Ingresar</button>            <br />
+          </div>
+          <div class="form-group text-center mt-3">
+            <a href="recuperacion/correo.html" class="text-muted" style="font-size:12px;">
+              ¿Olvidaste tu contraseña?
+            </a>
+          </div>
+        </form>      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="modalterminos" name="modalterminos" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header bg-color-1 center">
+          <h5 class="modal-title login-title">Ley de responsabilidades y sanciones para el estado de sonora</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div class="modal-body p-0">
+              <iframe src="https://yoremia.gob.mx/assets/pdf/LeyResponsabilidadesYSancionesEstadoSonora-2024.pdf" width="100%" style="border:none; height:450px;"></iframe>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+</body>
+<footer class="footer-login fixed-bottom">
+
+  <!-- FOOTER INFO LOGO SEC -->
+  <div class="footerInfoArea full-width clearfix" style="padding: 0 !important;">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-12">
+          <div class="footerTitle" style="margin: 8px 0 !important;">
+            <center>
+              <a href="https://www.sec.gob.mx/" target="_blank" rel="noopener noreferrer"><img src="assets/img/logo_SEC_H.png" style="width: 150px !important;" aria-label="Logo SEC, redirije al sitio de SEC Sonora"></a>
+            </center>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- COPY RIGHT -->
+  <div class="copyRight clearfix">
+    <div class="container">
+      <div class="row">
+        
+        <div class="col-sm-7 col-xs-12">
+          <div class="copyRightText">
+            <p>Versión 14NOV2025.1020 © 2025 Algunos derechos reservados. 15-11-2025 20:35:46</p>
+          </div>
+        </div>
+        <div class="col-sm-5 col-xs-12">
+          <ul class="list-inline redes-login" aria-label="Redes sociales SEC.">
+            <li><a href="https://www.facebook.com/SECSonoraOficial/" target="_blank" class="bg-color-8" aria-label="Facebook SEC Sonora oficial"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a></li>
+            <li><a href="https://www.instagram.com/secsonoraoficial/" target="_blank" class="bg-color-8" aria-label="Instagram SEC Sonora oficial"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+            <li><a href="https://twitter.com/SECSonora" target="_blank" class="bg-color-8" aria-label="SEC Sonora en X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+<script>
+		$(document).ready(function() {
+			setTimeout(function() {
+				document.getElementById("nombre_usuario").focus();
+			}, 650);
+
+      $("#terminos").on("change", function(){
+          if($(this).is(":checked")){
+            $("#modalterminos").modal("show");
+          }
+      });
+
+      $("#togglePassword").on("click", function(){
+        let input = $("#contrasena_usuario");
+        let type = input.attr("type") === "password" ? "text" : "password";
+        input.attr("type", type);
+
+        $(this).toggleClass("fa-eye fa-eye-slash");
+      });
+
+		})
+
+		function onSubmit(token) {
+			document.getElementById("formulario-login").submit();
+		}
+	</script>
+
+<!-- Mirrored from www.yoremia.gob.mx/login by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 15 Nov 2025 20:33:54 GMT -->
+</html>
